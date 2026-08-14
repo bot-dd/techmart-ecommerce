@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" fill="none">
+  <rect x="0" y="5" width="40" height="40" rx="8" fill="#E53238"/>
+  <text x="20" y="33" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-weight="bold" font-size="24">T</text>
+  <text x="50" y="35" fill="#1a1a2e" font-family="Arial, sans-serif" font-weight="bold" font-size="28">TechMart</text>
+</svg>
